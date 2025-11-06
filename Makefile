@@ -12,7 +12,7 @@ install: ## Install dependencies
 run: ## Run the Spring Boot application
 	./gradlew bootRun
 
-build: ## Build the application
+build: ## Build the  application
 	./gradlew build
 
 clean: ## Clean build artifacts

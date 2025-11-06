@@ -89,32 +89,52 @@ You should see: `Hello, World!`
 | Command | Description |
 |---------|-------------|
 | `make run` | Start the application |
-| `make build` | Build the application |
+| `make build` | Build the application (includes tests) |
+| `make test` | Run tests |
 | `make clean` | Clean build artifacts |
 | `make stop` | Stop all Gradle daemons |
 | `make fresh-run` | Stop daemons and run fresh |
+| `make help` | Show all available commands |
 
-## Learning Exercises
+## Learning Path
 
-### Exercise 1: Add a New Endpoint
+This project follows a structured learning path with **90 detailed tasks** organized into 22 modules.
 
-Try adding a new endpoint to `HelloController.kt`:
+📋 **See [TODO.md](TODO.md) for the complete learning roadmap with checkboxes to track your progress!**
 
-```kotlin
-@GetMapping("/name")
-fun getName(): String {
-    return "Your Name"
-}
-```
+### Learning Modules
 
-Restart the app and test: `curl http://localhost:8080/name`
+1. **Setup & Verification** (1 task)
+2. **Database Setup** (5 tasks) - PostgreSQL with Docker
+3. **Data Model** (3 tasks) - Entities, repositories, DTOs
+4. **Service Layer** (6 tasks) - Business logic for all operations
+5. **Controller Setup** (2 tasks) - REST controller foundation
+6. **GET Endpoints** (4 tasks) - List and retrieve operations
+7. **POST Endpoint** (2 tasks) - Create operations
+8. **PUT Endpoint** (2 tasks) - Update operations
+9. **DELETE Endpoint** (2 tasks) - Delete operations
+10. **Query Parameters** (3 tasks) - Filtering and searching
+11. **Validation** (5 tasks) - Input validation and error responses
+12. **Error Handling** (6 tasks) - Global exception handling
+13. **Integration Testing** (7 tasks) - Test all endpoints
+14. **Kafka Setup** (4 tasks) - Docker and configuration
+15. **Kafka Events** (4 tasks) - Event models and serialization
+16. **Kafka Producer** (6 tasks) - Send events on CRUD operations
+17. **Integrate Kafka** (4 tasks) - Connect service layer with producer
+18. **Kafka Consumer** (5 tasks) - Listen and process events
+19. **Kafka Testing** (4 tasks) - End-to-end event testing
+20. **Advanced Kafka** (4 tasks) - DLQ, retries (optional)
+21. **Documentation** (4 tasks) - API docs, Kafka docs
+22. **Final Polish** (7 tasks) - Pagination, monitoring, Docker
 
-### Next Steps
-- Add more endpoints (GET, POST, PUT, DELETE)
-- Add data models
-- Integrate a database (H2, PostgreSQL)
-- Add validation
-- Add error handling
+### Getting Started
+
+1. Open [TODO.md](TODO.md)
+2. Start with Module 1, Task 1
+3. Check off each task as you complete it
+4. Commit your progress after each module
+
+**Work sequentially - each task builds on the previous one!**
 
 ## Troubleshooting
 
